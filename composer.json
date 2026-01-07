@@ -1,0 +1,8 @@
+{
+  "name": "example/payroll-management",
+  "description": "Payroll Management app — composer dependencies for mPDF and PHPMailer (optional)",
+  "require": {
+    "mpdf/mpdf": "^8.1",
+    "phpmailer/phpmailer": "^6.8"
+  }
+}
